@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model checkpoints / weights (folder a_Model_*)
+a_Model_*/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.safetensors
+
+# Hasil eksperimen (folder a_results_*)
+a_results_*/
+
+# Dataset / circuit generated
+GeneratedCircuits/
+*.pkl
+*.npy
+*.npz
+
+# Log training
+*.log
+
+# Figure hasil (biasanya bisa di-generate ulang dari script)
+figures_appendix/
+*.png
+*.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
